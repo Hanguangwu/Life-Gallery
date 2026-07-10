@@ -1,0 +1,4 @@
+#baseURL = 'https://hanguangwu.github.io/Life-Gallery'
+languageCode = 'zh-cn'
+title = 'Life-Gallery'
+theme = 'gallery'
