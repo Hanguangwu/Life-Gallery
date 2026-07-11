@@ -1,7 +1,7 @@
 ---
 description: An magnificent site for hugo-theme-gallery. Images from all over the world.
 #lastmod: 2023-07-05
-title: Hugo Gallery
+title: The Gallery of My Travel Life When in University
 resources:
   - src: ai-generated-1742975542715.png
     params:
